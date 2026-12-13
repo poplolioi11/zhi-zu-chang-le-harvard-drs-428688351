@@ -1,0 +1,5235 @@
+{
+  "title": "《知足常樂》（1890 年刊本，DRS 428688351）轉錄 / Zhi zu chang le (1890 edition, DRS 428688351): Transcription",
+  "version": "0.2.0",
+  "publication_status": "candidate-unpublished",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "catalogue": "https://id.lib.harvard.edu/alma/990094317840203941/catalog",
+    "manifest": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2",
+    "manifest_sha256": "94e778fd0fe9bb6100eb29275ec8c5b75145f4b12077b80b3bcffc055653d735",
+    "institution": "Harvard-Yenching Library",
+    "catalogue_id": "428688351",
+    "title": "知足常樂",
+    "working_image_kind": "same-DRS PDF rasterization",
+    "source_pdf_sha256": "03271b4b891dc87b7378eb6ddb8fd8cc3ebec9ad997ac42b7b697d152a0dd194",
+    "source_carrier": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Harvard_drs_428688351_%E7%9F%A5%E8%B6%B3%E5%B8%B8%E6%A8%82.pdf"
+  },
+  "pages": [
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688353",
+      "label": "館方影像 1",
+      "image_sha256": "14d9fea7de1dcd6b58dfdc61e0cad4ef2fcd2642b456b662250553f0b6d2690e",
+      "state": "reviewed",
+      "note": "全幅是一冊線裝本的封面，紙色淺褐，四周露出深色背景。右邊緣有裝訂線，四處穿線孔約在原圖 y≈270、945、1525、2250。左上方有雙框印刷題簽，框線範圍約為 [94,194,497,1548]，框內一直行四個大字「知足常樂」，從上往下讀，沒有細註，也沒有刊記。題簽右側是後人用墨筆寫的英文，共六行：第一行「No. 1」是紅墨，下面有紅色波浪劃線；第二行「Contentment.」是黑墨，下面有一條橫線；其後四行是說明文字，也是黑墨，末行「Tract Society. 1890.」下面另有一條橫線。中部有鉛筆寫的館藏號一行和冊次一行。封面下半、題簽以下、裝訂線附近及四角都只有紙面纖維和磨損，沒有藏印、透墨或其他文字。全幅已讀完，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p001-c001",
+          "layer": "paratext",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            94,
+            194,
+            497,
+            1548
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c002",
+          "layer": "modern-mark",
+          "text": "No. 1",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            669,
+            56,
+            881,
+            125
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c003",
+          "layer": "modern-mark",
+          "text": "Contentment.",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            644,
+            131,
+            1200,
+            231
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c004",
+          "layer": "modern-mark",
+          "text": "Translated by Mrs Kwoh",
+          "uncertainties": [
+            {
+              "offset": 14,
+              "length": 3,
+              "candidates": [
+                "Mrs",
+                "Mr."
+              ],
+              "reason": "上標縮寫是連筆小字，看不清是 rs 還是 r 加句點。"
+            },
+            {
+              "offset": 18,
+              "length": 4,
+              "candidates": [
+                "Kwoh",
+                "Kwok",
+                "Kuoh"
+              ],
+              "reason": "手寫連筆：第二字母可讀成 w 或 u，末字母可讀成 h 或 k。原圖較接近 Kwoh。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            550,
+            288,
+            1463,
+            375
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c005",
+          "layer": "modern-mark",
+          "text": "& revised by H. James.",
+          "uncertainties": [
+            {
+              "offset": 13,
+              "length": 2,
+              "candidates": [
+                "H.",
+                "W.",
+                "H.H."
+              ],
+              "reason": "首字母筆畫交疊、有花飾，看不準是 H、W，還是兩個 H 縮寫。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            550,
+            381,
+            1475,
+            469
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c006",
+          "layer": "modern-mark",
+          "text": "Issued by Shanghai",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            550,
+            475,
+            1413,
+            556
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c007",
+          "layer": "modern-mark",
+          "text": "Tract Society. 1890.",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            556,
+            569,
+            1313,
+            675
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c008",
+          "layer": "modern-mark",
+          "text": "TA 1980.2/8692",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            625,
+            875,
+            1238,
+            1000
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p001-c009",
+          "layer": "modern-mark",
+          "text": "v.1",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            844,
+            1063,
+            950,
+            1138
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688354",
+      "label": "館方影像 2",
+      "image_sha256": "8f4669afe2d83fd61afd5904d01ff96df429ed76562a16afe9093714ea185251",
+      "state": "reviewed-blank",
+      "note": "全幅為封面內側或護葉，是素色褐紙，沒有框線、欄線、版心，也沒有印刷文字、手書、藏印、題簽或旁註，欄數為0。左緣約 x 0–69、y 0–2481 是相鄰葉近書脊處的淺色紙邊，未見文字。右緣約 x 1506 以外、下緣約 y 2481 以下、上緣約 y 0–12 是深色拍攝底板。可見非文字痕跡如下：中下方約 [662,1775,694,1888] 有一道斜向擦痕或紙纖維；右下約 [1138,1880,1162,1906] 有一個小型深色污點；右緣約 [1437,2000,1494,2481] 有一道從右緣斜向下緣的摺痕；左下約 [44,2245,66,2295] 是紙邊毛口或纖維，不是字跡；全幅另散佈細小纖維斑點，例如約 [338,840,392,868]、[172,2048,232,2058]。first 軌的位置描述大致相符，但它把左下毛口標在約 y 1850–1900、右下污點標在約 (1140,1800)，與原圖不合。按原圖像素座標應為左下毛口約 y 2245–2295、右下污點約 (1150,1894)，看來該軌用的是顯示縮圖座標，本輸出已改為原圖座標。first 軌說左緣紙邊為 x 0–56，blind 軌說 x 0–69；原圖約到 x 69，採 blind 軌。兩軌原始欄都是空的，所以沒有欄要處理去向。整幅未見透墨、隱字或卷背字跡，沒有未讀位置。",
+      "columns": []
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688355",
+      "label": "館方影像 3",
+      "image_sha256": "00bf7a015b5e53648ecc3c6427b2545b5baafed4bde97786c0910859d6e0f254",
+      "state": "reviewed",
+      "note": "單面扉頁（書名頁）。基準圖 1537×2500，檢視時縮為 1230×2000，座標已乘 1.25 換回基準圖像素。四周是淡藍灰色單線方框，約 x81–1419、y494–2056；兩軌所給的框高（y319–2050、y356–1744）都和圖面不符。框內兩條豎線分出右、中、左三欄。中欄是大字書名「知足常樂」四字，墨色淡藍灰，和框線同色，字形正向，判為原印淡色墨，不是透墨。右欄、左欄各有上下兩段小字。四段的位置和範圍都已在全幅圖及四張對比局部圖上核過，但墨色極淡，紙紋又很重，對比圖上也只看得到筆畫輪廓，不能可靠地逐字辨認。因此四段都以單個□代表，字數不定，另列 gaps 和 uncertainties，不按文意補字。右上段中部和左下段後半各有局部輪廓，但不足以確定字形，不採錄。框外天頭、地腳、左邊空白及右側黃褐色裝訂邊都沒有文字。右下黃斑壓在右欄下段小字上；x≈1131、y≈1388 有一點黑色墨漬；左下有摺痕和裂痕。三者都不是文字。全幅沒有藏印、題簽、旁註或圈點。全幅沒有未查看的區域。",
+      "columns": [
+        {
+          "id": "p003-c001",
+          "layer": "paratext",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "□代表整段字數不定的小字（約 8 字），墨色極淡，對比局部圖上仍不能逐字辨認"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "整段小字，字數未定（估約8字）",
+              "cause": "faint-ink",
+              "reason": "墨色極淡，紙紋干擾，全幅和對比局部圖都讀不出"
+            }
+          ],
+          "bbox": [
+            1131,
+            588,
+            1200,
+            1075
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p003-c002",
+          "layer": "imprint",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "□代表整段字數不定的小字（約 5 字），墨淡兼被污斑遮掩，不能辨認"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "整段小字，字數未定（估約5字）",
+              "cause": "faint-ink",
+              "reason": "墨色極淡，又疊着黃色污漬，對比局部圖上仍讀不出"
+            }
+          ],
+          "bbox": [
+            1125,
+            1744,
+            1200,
+            2038
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p003-c003",
+          "layer": "paratext",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            569,
+            612,
+            938,
+            1912
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p003-c004",
+          "layer": "paratext",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "□代表整段字數不定的小字（約 8–10 字），墨色極淡，不能逐字辨認"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "整段小字，字數未定（估約8–10字）",
+              "cause": "faint-ink",
+              "reason": "墨色極淡，對比局部圖上仍只見輪廓"
+            }
+          ],
+          "bbox": [
+            262,
+            588,
+            328,
+            1112
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p003-c005",
+          "layer": "imprint",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [],
+              "reason": "□代表整段字數不定的小字（約 5–7 字），墨色極淡；疑似含「書局」，未能確認"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "整段小字，字數未定（估約5–7字）",
+              "cause": "faint-ink",
+              "reason": "墨色極淡，對比局部圖上仍讀不出"
+            }
+          ],
+          "bbox": [
+            262,
+            1750,
+            328,
+            2038
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688356",
+      "label": "館方影像 4",
+      "image_sha256": "08169045eff2dfcdab9d61258db9988abb7a56087deb3c49fb83a03a95673209",
+      "state": "reviewed-blank",
+      "note": "全幅是一張空白襯紙，沒有版框、界欄、版心、文字欄、細註、藏印、題簽、旁註、圈點或透墨，欄數為0，無未讀位置。版面（原圖像素座標）：左緣約x 0–56是相鄰頁的黃褐色紙邊，在書口或裝訂一側，邊上未見文字；主紙面約x 56–1494、y 0–2488；右緣約x 1480–1494有一條窄的淺黃褐色紙邊，再往右約x 1494–1536露出深色背景；底部約y 2488以下也是深色背景。紙面只有纖維、零星黃褐斑和小黑點。中段約(890–920,1205–1230)有一小段捲曲的褐色纖維，不是字。右下角從約(1488,1712)斜向延伸到約(1250,2488)有一道摺痕或裂痕，摺痕帶有灰色陰影，沒有筆畫。中上部及左中有幾處淡黃水漬，例如約(355–380,1020–1050)。這幾處經回圖核對都不是文字或印痕。兩軌原始輸出都沒有units，所以沒有原始欄需要交代去向，excluded為空。兩軌都說全幅空白，與原圖一致。first軌把左邊紙邊稱為「裝訂邊」，blind軌稱為「相鄰一頁的書口紙邊」。從圖上只能確定那是相鄰頁的黃褐色紙邊，兩種說法不影響讀錄結果。",
+      "columns": []
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688357",
+      "label": "館方影像 5",
+      "image_sha256": "79cace278fe759c416569295d39272d6f70f60fa6df9a17d1ce80ce43f754b05",
+      "state": "reviewed",
+      "note": "全幅是書名頁（牌記式題頁）。四周有雙線外框，框內兩條直界線把版面分成右、中、左三區，共五欄文字，按右至左讀：右區上欄是西曆紀年，右區下欄是發行者；中區是大字書名「知足常樂」一欄；左區上欄是中曆干支紀年，左區下欄是印刷者。右區下欄開頭的「中國」二字是小字，並排擠在一個字位內，「中」在右上、「國」在左下，依讀序錄作「中國」，下面接大字「聖教書會發」。框內滿布背面葉透過來的淡灰反向字，屬透墨，不是本面文字，不錄。右緣是書口及相鄰紙葉邊，沒有文字。框外天頭、地腳和左邊空白處都沒有字。沒有看到藏印、題簽、旁註、圈點或現代標記。全幅都已查過，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p005-c001",
+          "layer": "imprint",
+          "text": "耶穌降世一千八百九十年",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1131,
+            550,
+            1206,
+            1275
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p005-c002",
+          "layer": "imprint",
+          "text": "中國聖教書會發",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1125,
+            1738,
+            1206,
+            2150
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p005-c003",
+          "layer": "paratext",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            563,
+            575,
+            913,
+            2125
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p005-c004",
+          "layer": "imprint",
+          "text": "光緒十六年歲次庚寅",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            250,
+            550,
+            331,
+            1163
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p005-c005",
+          "layer": "imprint",
+          "text": "上海美華書館擺印",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            250,
+            1656,
+            331,
+            2144
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688358",
+      "label": "館方影像 6",
+      "image_sha256": "85b42003bd436bada8284cff08529c970c9f6ce397ca2c8b06ce3d74cf905e4a",
+      "state": "reviewed-blank",
+      "note": "全幅是書名頁背面（左半葉），本面沒有印字或寫字。框內約 [119,328,1431,2081] 有一個淡灰色的鏡像雙線邊框和反字，都是正面的透墨。大字「知足常樂」在中間；右側一欄可見「光緒十六年歲次庚寅」，其下另一段是「上海美華書館擺印」；左側一欄可見「耶穌降世……」，其下另一段是「……中國聖教書會發」。這些字左右反向、墨色淡，不屬本面文字，所以不錄。左緣約 x 0–60 是相鄰紙葉的黑色邊框殘線和書口紙邊；左下約 [0,1725,40,2025] 有一段紅色裝訂或包角痕，沒有文字。右緣約 x 1500–1535 是紙邊和疊邊襯底。天頭、地腳和框內外的空白紙面都已逐區看過，沒有本面墨字、藏印、題簽、旁註、圈點或現代標記。欄數為零，沒有細註，也沒有未讀位置。兩軌候選都是 units=[]，沒有原始欄需要分配證據去向。",
+      "columns": []
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688359",
+      "label": "館方影像 7",
+      "image_sha256": "8d0d8c5d22288a4252ceda0d76974e4794fcff6979cac95d311044a927451072",
+      "state": "reviewed",
+      "note": "這一幅是單個半葉，四周有雙線邊框，框線約在 x≈38–1425、y≈656–2288。框內由右至左先是題目一欄「知足常樂」，接着是正文八欄。每欄二十個字，句讀「、」是原來印在欄內的，已收進 text。框左側是版心，從上到下有書名「知足常樂」、魚尾和頁碼「一」。第一欄下端「當初是耶」一帶，以及題目欄下方的空白處，蓋了一方朱文藏印。印下面的正文墨字仍可辨認。框外右側是鄰葉的書口紙邊，沒有字。天頭空白，只有反面透過來的墨影，屬卷背透影，不錄。全幅沒有雙行細註、側記或圈點。仍有疑問的地方：第八欄第六字是「旣」還是「既」，無法從字形分清；朱印的末尾一欄也沒能讀出。兩處都已記在 uncertainties 和 gaps。",
+      "columns": [
+        {
+          "id": "p007-c001",
+          "layer": "body",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1300,
+            694,
+            1385,
+            912
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c002",
+          "layer": "body",
+          "text": "在英國有一個孤貧院、名耶利米院、因爲當初是耶",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1144,
+            690,
+            1256,
+            2255
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c003",
+          "layer": "body",
+          "text": "利米設立的、所以名爲耶利米孤貧院、在這院裡的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1000,
+            690,
+            1113,
+            2255
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c004",
+          "layer": "body",
+          "text": "人、不論享受甚麼福氣、永不知足、所以院內的牧師、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            856,
+            690,
+            969,
+            2265
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c005",
+          "layer": "body",
+          "text": "常常責備他們、就是來探望他們的朋友、也常加勸",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            713,
+            690,
+            825,
+            2255
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c006",
+          "layer": "body",
+          "text": "勉、他們總是不聽、因此院長恐嚇他們、說將來在你",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            569,
+            690,
+            681,
+            2255
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c007",
+          "layer": "body",
+          "text": "們身上、要按第二十七條院規、把你們趕出院去、因",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            425,
+            690,
+            538,
+            2255
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c008",
+          "layer": "body",
+          "text": "爲第二十七條院規說、凡院內的人、無論是誰、若因",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            281,
+            690,
+            394,
+            2255
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c009",
+          "layer": "body",
+          "text": "不知誤犯、旣經勸勉以後、仍舊不改、到了月底、可以",
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "旣",
+                "既"
+              ],
+              "reason": "原圖解析度下無法分辨右旁是「旡」還是「无」。兩軌各取一種寫法。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            138,
+            690,
+            250,
+            2255
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p007-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            681,
+            119,
+            988
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p007-c011",
+          "layer": "running-title",
+          "text": "一",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            1868,
+            119,
+            1905
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p007-c012",
+          "layer": "modern-mark",
+          "text": "哈佛燕京圖書",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 6,
+              "candidates": [
+                "哈佛燕京圖書"
+              ],
+              "reason": "朱印顏色淡，又和正文墨字重疊。「佛」「京」「圖」「書」的部件比較清楚，「哈」「燕」只能看到局部。"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 6,
+              "extent": 1,
+              "cause": "印文模糊、與墨字重疊",
+              "reason": "印面最左一欄只剩殘筆，可能是「館」或「館藏」等字，字數無法確定。"
+            }
+          ],
+          "bbox": [
+            1131,
+            1870,
+            1350,
+            2130
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688360",
+      "label": "館方影像 8",
+      "image_sha256": "1e3f4d11666fd1997688f6d190f0cca0bbda4cf8d4eed96664a4657de9ce4178",
+      "state": "reviewed",
+      "note": "整張圖都看過了。這是一個半葉，四周有邊框。框內右側是版心折口，上部有淺淡、只露出半邊的書名，下方有黑色魚尾。正文共九欄，從右讀到左，每欄滿行二十字，第一欄「逐出院去」接續前頁。版面沒有雙行細註、沒有藏印，也沒有側記。天頭在框線上方（原圖約 y<400），空白無字；地腳在框線下方，空白無字。左側框外露出鄰葉的邊框線和紙邊，沒有文字。欄與欄之間及天頭可見背面字反向透墨，屬卷背透影，不錄。欄內的頓點「、」是原印，已收入 text。沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p008-c001",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 4,
+              "candidates": [
+                "知足常樂"
+              ],
+              "reason": "位在版心折口，只露出半邊，筆畫淺淡，四字都靠殘形推定，以「知」最模糊"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1386,
+            440,
+            1432,
+            622
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p008-c002",
+          "layer": "body",
+          "text": "逐出院去、誰知他們還是和沒聽見一樣、仍舊一進",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1290,
+            430,
+            1400,
+            2410
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c003",
+          "layer": "body",
+          "text": "院來、就咕囔、並且拿定主意、要咕囔到底、後來這一",
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "右部件下半筆畫繁密，「囊」「襄」難分"
+            },
+            {
+              "offset": 16,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "和 offset 5 同一個字形，無法確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1146,
+            430,
+            1258,
+            2410
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c004",
+          "layer": "body",
+          "text": "方的牧師、和會中有職分的人、就一齊用力、一面嚴",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1002,
+            430,
+            1114,
+            2410
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c005",
+          "layer": "body",
+          "text": "嚴責備他們、一面勸勉他們、也有用院規恐嚇他們",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            858,
+            430,
+            970,
+            2410
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c006",
+          "layer": "body",
+          "text": "的、無奈他們到底不聽、這院內的牧師、每禮拜進院",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            714,
+            430,
+            826,
+            2410
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c007",
+          "layer": "body",
+          "text": "察看他們的時候、看見這个光景、心中就時常憂愁、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            570,
+            430,
+            682,
+            2420
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c008",
+          "layer": "body",
+          "text": "衆管院的人、也想把院裡的人、都趕出去、幸虧來了",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            426,
+            430,
+            538,
+            2410
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c009",
+          "layer": "body",
+          "text": "一人、是他們從來沒見過的、纔把他們救出來了、要",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            282,
+            430,
+            394,
+            2410
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p008-c010",
+          "layer": "body",
+          "text": "知這人怎樣救了他們、請往下看、有一日院內的牧",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            138,
+            430,
+            250,
+            2410
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688361",
+      "label": "館方影像 9",
+      "image_sha256": "2c3bf2c3537564e7f5cdab4ce742b87d6db256d4291f0ba07c560ea10bc0ece9",
+      "state": "reviewed",
+      "note": "全幅是一張左半葉，由右向左讀。雙線版框約在 x38–1450、y415–1944。框內正文共九行，每行頂格起、到框底止，約十九至二十字，行頭與行尾都已逐一核對，沒有漏行。各字右下刷印頓點「、」，已照原圖保留在 text 內。原圖「又」字中間帶點，形近「叉」，是本書的印刷字形，錄作「又」。第二行「阿利福」三字左側有直線專名線，已記入 marks，不錄成文字。左側版心上段刷印書名「知足常樂」，下接魚尾，約在 y800–862。版心直線往下延伸，下段有頁碼「二」。版心外的左緣約 (60,1562) 有一個小墨點，屬於紙面污點，不是文字。天頭（y0–415）和地腳（y1944–2500）是空白紙面，沒有藏印、題記或旁註。右緣 x≈1460–1534 露出下一葉的書邊和版框，沒有可見文字。全幅已看完，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p009-c001",
+          "layer": "body",
+          "text": "師、當吃早飯的時候、對他婦人說、我方纔收了一封",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1291,
+            430,
+            1425,
+            1928
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c002",
+          "layer": "body",
+          "text": "信、是我的狄同窗、阿利福寫的、我有多年沒得他的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1141,
+            430,
+            1275,
+            1928
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 9,
+              "kind": "proper-name-line",
+              "form": "直線，貫通阿利福三字",
+              "position": "字列左側，約 x1131, y1075–1250",
+              "certainty": "high",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p009-c003",
+          "layer": "body",
+          "text": "音信、信內說、我若肯收留他、他要來住幾天、又說、凡",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            991,
+            430,
+            1125,
+            1928
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c004",
+          "layer": "body",
+          "text": "我名下的人無論是誰、若有甚麼病症、他都肯費心",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            841,
+            430,
+            975,
+            1928
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c005",
+          "layer": "body",
+          "text": "醫治、有腿斷不中用的、他肯給他割了去、有牙痛的、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            697,
+            430,
+            831,
+            1928
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c006",
+          "layer": "body",
+          "text": "他肯給他摘了去、又說、他若不見我的回信、到禮拜",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            547,
+            430,
+            681,
+            1928
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c007",
+          "layer": "body",
+          "text": "三晚上、就來了、又說、當初在書房裡、他欠我六個五",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            397,
+            430,
+            531,
+            1928
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c008",
+          "layer": "body",
+          "text": "彩玻璃球、他必帶來還我、我給他弄壞的鵝翎筆、也",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            254,
+            430,
+            388,
+            1928
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c009",
+          "layer": "body",
+          "text": "當趁此機會還他、因爲從前在書房裡、他正寫字的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            106,
+            430,
+            250,
+            1928
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p009-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            425,
+            125,
+            800
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p009-c011",
+          "layer": "paratext",
+          "text": "二",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            70,
+            1795,
+            145,
+            1840
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688362",
+      "label": "館方影像 10",
+      "image_sha256": "2c26dfd11e5b533d9ba74f9b50e21503ac4a999fe59dc685aefa76468d4cafa1",
+      "state": "reviewed",
+      "note": "全幅是一張右半葉。雙線版框在原圖上約為 x≈120–1480、y≈425–1450。框內正文共九行，由右向左豎排，每行滿行，上接前頁末行。各行行頭在 y≈444，行尾在 y≈1425，「筆、」「此、」等行末頓點延伸到 y≈1440。句讀是印在行內右下的頓點「、」，已錄入 text，不另作 marks。版框右界外的版心折口約在 x≈1430–1460、y≈800–850，可見魚尾殘部，沒有書名或頁碼文字。框內右側有一條縱向界線，沒有文字。上方天頭（y0–425）和下方地腳（y1450–2500）都是素紙，沒有藏印、旁註或批校。左緣 x0–120 露出前一葉的書邊和框線，沒有可讀文字。兩軌 bbox 的下界都不對：first 軌是 2031，blind 軌是 1838，都超出實際文字範圍，現已依原圖改為 y≈1440。全幅各區域都已查過，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p010-c001",
+          "layer": "body",
+          "text": "時候、我打了他一巴掌、汚了他的仿本、把筆也弄壞",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1294,
+            444,
+            1431,
+            1430
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c002",
+          "layer": "body",
+          "text": "了、又使他挨了三戒尺、所要我還的、就是那一支筆、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1150,
+            444,
+            1286,
+            1440
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c003",
+          "layer": "body",
+          "text": "又說、當初沾汚的仿本、是他正寫到知足常樂四個",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1006,
+            444,
+            1142,
+            1430
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c004",
+          "layer": "body",
+          "text": "字的時候、雖然挨了三戒尺、這四個字、却種在他心",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            861,
+            444,
+            997,
+            1430
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c005",
+          "layer": "body",
+          "text": "裡、使他終身不忘、所以他從那一天直到如今、凡事",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            717,
+            444,
+            853,
+            1430
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c006",
+          "layer": "body",
+          "text": "知足、常常快樂、甚至到了極貧寒的地步、也是知足、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            572,
+            444,
+            708,
+            1440
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c007",
+          "layer": "body",
+          "text": "有一次他兩天的工夫、只吃了一半小饅頭、一隻青",
+          "uncertainties": [
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [
+                "半",
+                "牛"
+              ],
+              "reason": "上方兩點墨色淡，字形近似「牛」；依文意和殘存筆畫採「半」。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            427,
+            444,
+            563,
+            1430
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c008",
+          "layer": "body",
+          "text": "蛙腿、以後雖再沒到這个地步、却有數次幾乎如此、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            283,
+            444,
+            419,
+            1440
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p010-c009",
+          "layer": "body",
+          "text": "又說、現在我不用回他信、因爲他不定在何處、到禮",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            138,
+            444,
+            274,
+            1430
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688363",
+      "label": "館方影像 11",
+      "image_sha256": "754bccb6f60dd7899b0ab1ec1e5c9278b267a62988c3d06a81ce0b234d1e30bb",
+      "state": "reviewed",
+      "note": "全幅是一個半葉，有四周雙邊框（外框約 x106–1431、y398–2294），框內有9欄正文，由右往左讀，每欄由框頂到框底，沒有截斷。左框外是版心條：上方有書口題「知足常樂」，下面有魚尾（約 x38–119、y800–862），下部有葉碼「三」。第2欄「阿爾蘭人」與第3欄「爾蘭」右側有雙豎專名線，已列入 marks。各欄字右下的「、」是原印句讀，已錄入 text。框上方是空白紙面；右緣是裝訂側紙邊與暗色書衣邊，沒有文字；框下方是空白紙面。全幅沒有藏印、題簽、手寫旁註或重拍，也沒有未讀位置。第1欄「拜」字接續前葉（禮拜三）。",
+      "columns": [
+        {
+          "id": "p011-c001",
+          "layer": "body",
+          "text": "拜三晚上、他必到我家中、牧師的婦人、聽見這些話、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1281,
+            413,
+            1421,
+            2280
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c002",
+          "layer": "body",
+          "text": "就說、這人不是阿爾蘭人罷、我們從來沒收留過阿",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1131,
+            413,
+            1281,
+            2280
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 11,
+              "kind": "proper-name-line",
+              "form": "雙豎線",
+              "position": "阿爾蘭人右側",
+              "certainty": "high",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p011-c003",
+          "layer": "body",
+          "text": "爾蘭人、因爲他們、不會守規矩、牧師說、不怕、不論他",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            987,
+            413,
+            1131,
+            2280
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 2,
+              "kind": "proper-name-line",
+              "form": "雙豎線",
+              "position": "爾蘭右側（欄頭）",
+              "certainty": "medium",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p011-c004",
+          "layer": "body",
+          "text": "是那國的人、我知道他是最有規矩、最有禮貌的人、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            843,
+            413,
+            987,
+            2280
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c005",
+          "layer": "body",
+          "text": "無論行起坐臥、都是有體統的、牧師吃完了飯、就拍",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            696,
+            413,
+            843,
+            2280
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c006",
+          "layer": "body",
+          "text": "着手、大大的歡喜說、這一方的牧師、和衆管事的、已",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            554,
+            413,
+            696,
+            2280
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c007",
+          "layer": "body",
+          "text": "經屢次勸這院裏的人、都沒得着益處、現在我要請",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            410,
+            413,
+            554,
+            2280
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c008",
+          "layer": "body",
+          "text": "這位狄窗友、再去勸勸他們、看他們怎樣、我這狄窗",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            266,
+            413,
+            410,
+            2280
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c009",
+          "layer": "body",
+          "text": "友、是個圓臉、如同十五的月亮一樣、滿面春風、一團",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            122,
+            413,
+            266,
+            2280
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p011-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            38,
+            413,
+            119,
+            800
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p011-c011",
+          "layer": "paratext",
+          "text": "三",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            78,
+            1990,
+            144,
+            2055
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688364",
+      "label": "館方影像 12",
+      "image_sha256": "160e548ed1e721d2279ec4a0e65b4fd532786272693f8f9fb279b02427d80edb",
+      "state": "reviewed",
+      "note": "全幅是一個半葉。四周雙邊框的外框約 x 98–1494、y 406–2319。框內右側有一條窄的版心條（約 x 1425–1494），只見魚尾的局部（約 y 790–825），沒有書口題字或葉碼。正文共 9 欄，從右往左讀，每欄由框頂寫到框底，沒有截斷的欄。欄內頓點「、」是原印，已收入 text。左緣是相鄰葉的紙邊和一條邊框線（約 x 0–65），沒有可讀文字。框上方（y 0–406）和框下方（y 2319–2500）都是空白紙面。右緣是書葉堆疊的邊，沒有文字。沒有藏印、旁註、圈點或現代標記。第 1 欄開頭「和氣」承接前頁，第 9 欄末尾「遮擋」接下頁。全幅已讀，沒有未讀的位置。",
+      "columns": [
+        {
+          "id": "p012-c001",
+          "layer": "body",
+          "text": "和氣、他的牙齒、永遠露在外面、因爲笑的閉不住嘴、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1300,
+            430,
+            1425,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c002",
+          "layer": "body",
+          "text": "他若來了、我必領他到院裡去、看他能勸化他們不",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1150,
+            430,
+            1300,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c003",
+          "layer": "body",
+          "text": "能、我想他們一見這位朋友的面、一定生出快樂的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1000,
+            430,
+            1150,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c004",
+          "layer": "body",
+          "text": "心來、及到了禮拜三、這位狄先生果然來了、他的身",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            856,
+            430,
+            1000,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c005",
+          "layer": "body",
+          "text": "體很矮、穿着一身頂厚的大袍子、是用不透水的布",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            713,
+            430,
+            856,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c006",
+          "layer": "body",
+          "text": "作的、他就指着袍子取笑說、這件衣服、雖然不透水、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            569,
+            430,
+            713,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c007",
+          "layer": "body",
+          "text": "却不必於人有益、因爲有些不知足的人、只見幾天",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            425,
+            430,
+            569,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c008",
+          "layer": "body",
+          "text": "不下雨、就咕噥、衣服太乾了、他手裡拏着一把大傘、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            281,
+            430,
+            425,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p012-c009",
+          "layer": "body",
+          "text": "又指着傘說、這傘我不論走到那裡、他都給我遮擋",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉"
+              ],
+              "reason": "字形中間多一短點，近「叉」。依文意應作「又」。原圖可能是印刷形態或墨點，不能完全確定。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            125,
+            430,
+            281,
+            2310
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688365",
+      "label": "館方影像 13",
+      "image_sha256": "ca51c6c0840663112548a7037e921598d9625a311d3ca6b36ce7bc4ed06e5b7a",
+      "state": "reviewed",
+      "note": "全幅是一個半葉（左半葉），四周有雙線邊框，框上方天頭空白。框內有正文9欄，右起直行，每欄20字。字旁印的頓點「、」是本來就印在欄內的標點，照原樣錄進 text。左側版心直書「知足常樂」，下面有魚尾，下方頁碼「四」。第7欄「阿爾蘭」左側有專名雙線，已列入 marks。紙面有背面透墨的淡字影，認不出字，也不屬本面文字。右緣露出相鄰葉的紙邊與框線，沒有可讀的字。沒有細註、旁註或藏印，全幅沒有未讀的位置。第2、3欄「又」字字形近「叉」，已列入 uncertainties。",
+      "columns": [
+        {
+          "id": "p013-c001",
+          "layer": "body",
+          "text": "了許多風雨、人一見他的眼睛、就知道他是好取笑",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1270,
+            435,
+            1400,
+            2345
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c002",
+          "layer": "body",
+          "text": "的人、他的牙又白、又結實、在他的眼以下、嘴以上、還",
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉"
+              ],
+              "reason": "印形近「叉」，可能是當時刊本「又」的異寫，按文義作「又」"
+            },
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉"
+              ],
+              "reason": "同上，印形近「叉」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1142,
+            435,
+            1272,
+            2345
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c003",
+          "layer": "body",
+          "text": "有一塊小肉、就是他的鼻子、比別人的鼻子、又細又",
+          "uncertainties": [
+            {
+              "offset": 20,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉"
+              ],
+              "reason": "印形近「叉」，按文義作「又」"
+            },
+            {
+              "offset": 22,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉"
+              ],
+              "reason": "欄尾字，印形近「叉」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1015,
+            435,
+            1145,
+            2345
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c004",
+          "layer": "body",
+          "text": "小、不能不說是鼻子、就是了、永遠不能再長、別人若",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            885,
+            435,
+            1015,
+            2345
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c005",
+          "layer": "body",
+          "text": "有這樣的鼻子、心裡必定常常不安、他却毫不在意、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            750,
+            435,
+            880,
+            2345
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c006",
+          "layer": "body",
+          "text": "自己常說、我這個鼻子、雖小、却是從祖宗傳流下來",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            623,
+            435,
+            753,
+            2345
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c007",
+          "layer": "body",
+          "text": "的、阿爾蘭從第一代的人、就是這樣的小鼻子、所以",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            495,
+            435,
+            625,
+            2345
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 2,
+              "kind": "proper-name-line",
+              "form": "雙直線，從「阿」到「蘭」，共3字",
+              "position": "字的左側",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p013-c008",
+          "layer": "body",
+          "text": "我不得不接受、他手中拏着一個彎彎龍鼻子、是在",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            365,
+            435,
+            495,
+            2345
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c009",
+          "layer": "body",
+          "text": "戰場中割下來的、以後給他安過幾次、到底沒安上、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            240,
+            435,
+            370,
+            2345
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p013-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            431,
+            119,
+            763
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p013-c011",
+          "layer": "paratext",
+          "text": "四",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            45,
+            1865,
+            117,
+            1945
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688366",
+      "label": "館方影像 14",
+      "image_sha256": "2ea439aa0ea7037d43d01b9aa22aac27e0d2296908f887ec1a0d0685411a9b04",
+      "state": "reviewed",
+      "note": "全幅為一個半葉。四周有邊框，內欄右起直行正文9欄，每欄20字。原印頓點「、」位於字的右下方，已計入 text。框內右緣有一條細內欄線，線外窄條內只見背面或鄰葉的透墨字影，不能辨識，不屬本面文字。框右外緣約 x1480–1515、y770–815 見魚尾狀斜紋飾，版心題名和葉碼不在影幅內，沒有可讀的字。天頭（y0–395）、地腳（y2245–2500）都是空白紙面。左緣 x0–60 露出鄰葉紙邊和一條框線，沒有可讀的字。沒有細註、藏印或旁註。全幅已讀完，沒有未讀的位置。兩軌的 bbox 下界都不準：first 為 2290，超出框底；blind 為 1780，只到欄身約四分之三。本次依原圖重新量取。",
+      "columns": [
+        {
+          "id": "p014-c001",
+          "layer": "body",
+          "text": "因此他想到自己的鼻子、心裡就越發感恩、因爲自",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1264,
+            428,
+            1412,
+            2225
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c002",
+          "layer": "body",
+          "text": "己的鼻子、還在臉上、這位先生一到、牧師和全家的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1122,
+            428,
+            1264,
+            2225
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c003",
+          "layer": "body",
+          "text": "人、都很歡喜接待他、因爲見他、不但吃飯有規矩禮",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            980,
+            428,
+            1122,
+            2225
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c004",
+          "layer": "body",
+          "text": "儀、凡事也都有上等人的體統、又因爲在兵營裡住",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            838,
+            428,
+            980,
+            2225
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c005",
+          "layer": "body",
+          "text": "了多年、所以他的言語行爲、沒有一點可指摘的、就",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            696,
+            428,
+            838,
+            2225
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c006",
+          "layer": "body",
+          "text": "是小孩子們、也願親近他、因爲他常把小孩子抱在",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            554,
+            428,
+            696,
+            2225
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c007",
+          "layer": "body",
+          "text": "自己的腿上、說戰場上的故事、給他們聽、連牧師的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            412,
+            428,
+            554,
+            2225
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c008",
+          "layer": "body",
+          "text": "用人、也都稱讚說、從來作客的、沒見過這樣和氣的、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            270,
+            428,
+            412,
+            2230
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p014-c009",
+          "layer": "body",
+          "text": "他們賓主二人又將所欠之物彼此奉還、狄先生還",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            140,
+            428,
+            270,
+            2225
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688367",
+      "label": "館方影像 15",
+      "image_sha256": "b0b821d96bd8eded121252907dfe6f0124a98a6d4a28ce1b3eebf466dfb6dcc9",
+      "state": "reviewed",
+      "note": "全幅是一個半葉，版心在左側。四周有雙線邊框，上框線約在y≈419，下框線約在y≈2350。框內正文共9欄，由右至左豎排，每欄20字至22字（連頓點計）。頓點「、」直接印在欄內，已錄入正文，不另計入marks。版心從上到下為書口題「知足常樂」、魚尾和葉碼「五」。第1欄「土耳其」和第4欄「耶利米」右側各有一條豎直專名線，已列入marks。右緣約x≈1460–1550可見相鄰書葉的紙邊和書口；正文背面有輕微透墨，不屬於本面文字。天頭（y<419）和地腳（y>2350）都查過，沒有文字、印記或批註。沒有小字雙行細註，也沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p015-c001",
+          "layer": "body",
+          "text": "牧師的球、是用珠子繡在土耳其的錦布上、牧師還",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1285,
+            425,
+            1420,
+            2340
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 14,
+              "kind": "proper-name-line",
+              "form": "單條豎線，覆蓋offset 11–13「土耳其」",
+              "position": "字右側",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p015-c002",
+          "layer": "body",
+          "text": "先生的筆、是用藍絲線和小珠子繡成的、這位先生、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1140,
+            425,
+            1280,
+            2340
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c003",
+          "layer": "body",
+          "text": "在此住了不多幾天、大約各處的事情俱已明白、所",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            995,
+            425,
+            1137,
+            2340
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c004",
+          "layer": "body",
+          "text": "以耶利米孤貧院的事、自然也到他的耳朶了、牧師",
+          "uncertainties": [
+            {
+              "offset": 17,
+              "length": 1,
+              "candidates": [
+                "朶",
+                "朵"
+              ],
+              "reason": "上部看似「几」形，傾向「朶」；但筆畫細部受解析度限制，不能完全排除正字「朵」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            850,
+            425,
+            993,
+            2340
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 4,
+              "kind": "proper-name-line",
+              "form": "單條豎線，覆蓋offset 1–3「耶利米」",
+              "position": "字右側",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p015-c005",
+          "layer": "body",
+          "text": "說、這院裡的人、將來我都要趕出去、因爲管事的、勸",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            706,
+            425,
+            848,
+            2340
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c006",
+          "layer": "body",
+          "text": "過數次、他們總不肯改、再不能忍耐了、還有許多人",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            563,
+            425,
+            705,
+            2340
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c007",
+          "layer": "body",
+          "text": "來勸他們、也沒有益處、狄先生說、你可以請一位醫",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            419,
+            425,
+            562,
+            2340
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c008",
+          "layer": "body",
+          "text": "生去、試試看他們怎樣、牧師說、我有意思請你去看",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            275,
+            425,
+            418,
+            2340
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c009",
+          "layer": "body",
+          "text": "看、却不要論及醫道、狄先生說、無論論甚麼、你只用",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            131,
+            425,
+            274,
+            2340
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p015-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            430,
+            119,
+            762
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p015-c011",
+          "layer": "running-title",
+          "text": "五",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            50,
+            2262,
+            119,
+            2325
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688368",
+      "label": "館方影像 16",
+      "image_sha256": "c713f70ed3c08f24c741452551a010c7d3663b140dbe1cbcba2aa4fbf1855d6a",
+      "state": "reviewed",
+      "note": "全幅為一個半葉，版心在右側書口。正文有四周框線：左邊是粗細雙線，上下各有一道橫框，上框約y≈381，下框約y≈2300。正文共九欄，由右至左豎排，每欄20字。欄內頓點緊貼字的右下方，屬原印標點，兩軌都已錄入text，所以不另列marks。右側版心只有一個魚尾，約在[1444,781,1512,850]，版心上方和魚尾上下都沒有印字。版心上段有淡影，看起來是紙背透墨，不是印字。正文行間透見的反向字跡同樣是紙背透墨，不錄。左緣x≈0–60是相鄰書葉的紙邊和裝訂處，右緣是疊葉書口，都沒有文字。天頭、地腳空白。沒有細註、旁註、藏印或題簽。全幅已經讀完，沒有未讀區域。只剩第九欄的「署」字因文意可疑未定，記在uncertainties。",
+      "columns": [
+        {
+          "id": "p016-c001",
+          "layer": "body",
+          "text": "呌我進去看看就是了、牧師又說、你進去能作甚麼",
+          "uncertainties": [
+            {
+              "offset": 12,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉"
+              ],
+              "reason": "字形是「又」內多一點，近似「叉」。這是本書通行的「又」字刻印字形，依文意錄作「又」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1300,
+            425,
+            1400,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c002",
+          "layer": "body",
+          "text": "呢、他們用着甚麼藥料、狄先生說、這也不妨、只用我",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1169,
+            425,
+            1263,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c003",
+          "layer": "body",
+          "text": "進去看看就是了、牧師又說、你進去到底要怎樣行",
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉"
+              ],
+              "reason": "字形與第1欄的「又」相同，都是內含一點的刻印字形，依文意作「又」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1019,
+            425,
+            1119,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c004",
+          "layer": "body",
+          "text": "呢、狄先生說、只用論他們的鼻子、就彀了、還用說別",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            875,
+            425,
+            975,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c005",
+          "layer": "body",
+          "text": "的麼、院內有鏡子沒有、牧師說有、每臥房裡一面、狄",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            731,
+            425,
+            831,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c006",
+          "layer": "body",
+          "text": "先生說、如此很好、他們若不悔改、我必呌他們每逢",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            588,
+            425,
+            688,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c007",
+          "layer": "body",
+          "text": "照鏡子的時候、羞的滿臉緋紅、如今要用他們各人",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            444,
+            425,
+            544,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c008",
+          "layer": "body",
+          "text": "自己的鼻子、教導他們規矩禮貌、這位先生、從前在",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            306,
+            425,
+            406,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p016-c009",
+          "layer": "body",
+          "text": "兵營裡、曾受過許多苦難、所以現在署有一點小福",
+          "uncertainties": [
+            {
+              "offset": 16,
+              "length": 1,
+              "candidates": [
+                "署",
+                "畧"
+              ],
+              "reason": "原圖字頂是罒，下半近似「者」，字形實為「署」。但「現在署有一點小福」文意不通，依文意可能是「畧」（略）誤刻或形近字。原圖照錄「署」，存疑"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            169,
+            425,
+            269,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688369",
+      "label": "館方影像 17",
+      "image_sha256": "83dc5d9ba001e7e4587f587b83e80381ed00a2eeb08b82d19ab6175350bab1f6",
+      "state": "reviewed",
+      "note": "全幅為一個半葉。框四周雙線，右框外可見相鄰書葉的紙邊和裝訂折口，沒有文字。框內正文直書，由右向左共9欄，每欄20字，句讀「、」原本就印在欄內，已收入 text。左側版心上方印書名「知足常樂」，下接魚尾黑紋，下方印葉次「六」。天頭和地腳都是空白紙面。全幅沒有細註、旁註、藏印或手寫圈點。第6欄「這」字與第7欄「他」字之間的欄縫，約在原圖 x≈559、y≈1769 處，有一小褐點。它不在任何字位上，判為污漬，不錄為文字或標記。全幅各區都已查過，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p017-c001",
+          "layer": "body",
+          "text": "氣、在他看來、也是大的、在別人看不出甚麼恩典來、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1288,
+            450,
+            1418,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c002",
+          "layer": "body",
+          "text": "他也看是頂大的恩典、所以他不論在那裡、見人有",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1138,
+            450,
+            1268,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c003",
+          "layer": "body",
+          "text": "一點不知足的意思、就極力責備他們、狄先生常對",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            994,
+            450,
+            1124,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c004",
+          "layer": "body",
+          "text": "人說、我在頂艱難的時候、就是兩天只吃了一半小",
+          "uncertainties": [
+            {
+              "offset": 20,
+              "length": 1,
+              "candidates": [
+                "半",
+                "牛"
+              ],
+              "reason": "原圖約在 y≈2050 處；字上方兩點印得淺，字形近「牛」。依「一半小饅頭」的文意取「半」。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            848,
+            450,
+            978,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c005",
+          "layer": "body",
+          "text": "饅頭、和一隻青蛙腿、除此以外、也有窮困的時候、總",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            703,
+            450,
+            833,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c006",
+          "layer": "body",
+          "text": "沒再到這個地步、所以從那時候、這狄先生每逢聽",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            563,
+            450,
+            693,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c007",
+          "layer": "body",
+          "text": "見有人說、我在某時受過恩典、他就必說、你不要如",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            423,
+            450,
+            553,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c008",
+          "layer": "body",
+          "text": "此說、因爲不論甚麼時候、你所受的、都是極大的恩",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            276,
+            450,
+            406,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c009",
+          "layer": "body",
+          "text": "典、甚至吃飯的時候、甚麼也沒有、只有一塊熱地瓜、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            138,
+            450,
+            268,
+            2200
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p017-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            60,
+            430,
+            130,
+            800
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p017-c011",
+          "layer": "paratext",
+          "text": "六",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            62,
+            1785,
+            128,
+            1850
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688370",
+      "label": "館方影像 18",
+      "image_sha256": "16f5dac21633bc1b3c25ffc91fb92b98a83bf88fcd831567e089488203ae8f63",
+      "state": "reviewed",
+      "note": "全幅是一個半葉，帶四周雙邊框。框內正文直書，由右向左共9欄，每欄20字，欄內印有頓點「、」作句讀，已依原印收入 text。人名「多馬」「約百」「哈喇」「雅各」（兩處）旁印有專名直線，列在 marks。右框外的版心可見魚尾黑紋殘部，約在原圖 x≈1450–1510、y≈780–830，影幅內沒有書名或頁碼文字。左緣 x≈0–75 是相鄰書葉的紙邊、框線殘部和裝訂處，沒有可讀文字。天頭（y≈0–405）和地腳（y≈2375–2500）是空白紙面，沒有細註、旁註或藏印。全幅都已讀完，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p018-c001",
+          "layer": "body",
+          "text": "他也以爲是大恩典、從此可知請狄先生進院去勸",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1274,
+            425,
+            1414,
+            2355
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c002",
+          "layer": "body",
+          "text": "戒他們、必是他頂喜歡作的事、牧師又說、你爲甚麼",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1134,
+            425,
+            1274,
+            2355
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c003",
+          "layer": "body",
+          "text": "單揀鼻子作題目呢、不可用冒煙的鍋底作題目麼、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            994,
+            425,
+            1134,
+            2355
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c004",
+          "layer": "body",
+          "text": "院中有一老人、名多馬、在六個月以前、他的鍋底不",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            854,
+            425,
+            994,
+            2355
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 8,
+              "kind": "proper-name-line",
+              "form": "直線",
+              "position": "「多馬」二字旁",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p018-c005",
+          "layer": "body",
+          "text": "大好燒、如今早修好了、他還是天天不住的咕囔、還",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            714,
+            425,
+            854,
+            2355
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c006",
+          "layer": "body",
+          "text": "有一人名約百、在二年前、他的椅子壞了、修好以後、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            574,
+            425,
+            714,
+            2355
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 4,
+              "kind": "proper-name-line",
+              "form": "直線",
+              "position": "「約百」二字旁",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p018-c007",
+          "layer": "body",
+          "text": "每逢看見那道縫、他也是不住的咕囔、又有一人、名",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            434,
+            425,
+            574,
+            2355
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p018-c008",
+          "layer": "body",
+          "text": "哈喇、因爲雅各的黧猫、每日在他的門口蹲着、也是",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            294,
+            425,
+            434,
+            2355
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 0,
+              "kind": "proper-name-line",
+              "form": "直線",
+              "position": "「哈喇」二字旁",
+              "certainty": "probable",
+              "display": ""
+            },
+            {
+              "after": 5,
+              "kind": "proper-name-line",
+              "form": "直線",
+              "position": "「雅各」二字旁",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p018-c009",
+          "layer": "body",
+          "text": "天天不住的咕囔、那雅各有一年多的工夫不出門、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            154,
+            425,
+            294,
+            2355
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 9,
+              "kind": "proper-name-line",
+              "form": "直線",
+              "position": "「雅各」二字旁",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688371",
+      "label": "館方影像 19",
+      "image_sha256": "e53504bbe9bf966c5b9b4edc56e9fef5f0e8c0817cd664cec4fbe8fdbbd42177",
+      "state": "reviewed",
+      "note": "全幅是一個右側半葉，正文有雙線版框。框內九欄，由右至左直書，每欄20字，沒有雙行細註。「、」是原印在字右下的句讀，已直接錄入 text。框左側版心有書名「知足常樂」、魚尾和葉次「七」。右緣露出相鄰葉和裝訂邊，上面沒有可讀文字。天頭和地腳是空白紙面，沒有藏印、題簽或旁註。各欄之間可見紙背反向透墨的淡字，不是本面文字，所以未錄。第一欄框外右側約 y≈1950 處和葉次「七」左側各有一道短墨痕，看來是版框或印刷殘痕，不是文字。全幅沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p019-c001",
+          "layer": "body",
+          "text": "大約永遠也不能出門、他的地氈原窄一點、不彀鋪",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1310,
+            425,
+            1430,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c002",
+          "layer": "body",
+          "text": "到墻根、管事的、就另買了一塊地氈、鋪在火爐旁邊、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1165,
+            425,
+            1290,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c003",
+          "layer": "body",
+          "text": "特爲呌他暖和、他還是天天不住嘴的咕囔、牧師把",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1020,
+            425,
+            1145,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c004",
+          "layer": "body",
+          "text": "衆人的過錯、細說一遍、願意狄先生另揀題目、只是",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            875,
+            425,
+            1000,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c005",
+          "layer": "body",
+          "text": "狄先生的主意已定、總要用鼻子爲題、院內的人、聽",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            730,
+            425,
+            855,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c006",
+          "layer": "body",
+          "text": "說有位先生、要來講道、因此滿院裏鬧鬧鬨鬨、彼此",
+          "uncertainties": [
+            {
+              "offset": 18,
+              "length": 2,
+              "candidates": [
+                "鬨",
+                "閧"
+              ],
+              "reason": "兩字外框筆畫細，「鬥」和「門」不能完全排除；目前看較近於「鬥」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            585,
+            425,
+            710,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c007",
+          "layer": "body",
+          "text": "對問說、他來要講甚麼呢、有預先知道風聲的、就說、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            440,
+            425,
+            565,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c008",
+          "layer": "body",
+          "text": "他要來講論鼻子、有人說、各人都有個鼻子、這個何",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            290,
+            425,
+            415,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c009",
+          "layer": "body",
+          "text": "用講論呢、從此大家、都要聽他怎樣說法、因爲世人",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            145,
+            425,
+            270,
+            2190
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p019-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            425,
+            125,
+            770
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p019-c011",
+          "layer": "running-title",
+          "text": "七",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            70,
+            1975,
+            125,
+            2063
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688372",
+      "label": "館方影像 20",
+      "image_sha256": "5b0db2b3a0251926e7a1128079d2d09ea84a9ef786e09b5ad8cbd5e73b1484ca",
+      "state": "reviewed",
+      "note": "全幅是一個半葉，在左頁位置。正文四周有雙線版框，框線約在 x112–1500、y400–2162。框內九欄，直書，由右到左讀，全為大字正文，沒有雙行小註。欄內頓點「、」是原印句讀，已錄入 text。多馬、約百、哈喇、雅各四個人名左旁有原印專名直線，已列入 marks。第一欄右側有一道細界線。右框外上方（約 y400–440）有版心魚尾，右上框外的淡字（可辨「知足常樂」一類字形）和右緣中段的淡頁碼都是背面透墨，框內字間也有透墨，均不錄為本面文字。左緣露出鄰葉紙邊、裝訂邊及鄰葉框線，沒有可讀文字。天頭和地腳是空白紙面，沒有藏印、題簽或旁註。沒有未讀位置。兩軌 bbox 的下界都到 2288–2300，已超出版框，現依原圖改為約 2130。",
+      "columns": [
+        {
+          "id": "p020-c001",
+          "layer": "body",
+          "text": "的脾性、凡論及自己的事、沒有不願意聽的、這時候",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1290,
+            435,
+            1395,
+            2130
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p020-c002",
+          "layer": "body",
+          "text": "狄先生若用知足爲題、斷不能行、院內的人、必說、知",
+          "uncertainties": [
+            {
+              "offset": 16,
+              "length": 1,
+              "candidates": [
+                "內",
+                "内"
+              ],
+              "reason": "字框內部筆畫是入形還是人形，在本解析度下無法確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1150,
+            435,
+            1255,
+            2130
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p020-c003",
+          "layer": "body",
+          "text": "足不知足、何用他說呢、像他那樣有錢、知足也是應",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1015,
+            435,
+            1120,
+            2130
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p020-c004",
+          "layer": "body",
+          "text": "當的、呌我有那些銀錢、也必知足、多馬也要說、在六",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            870,
+            435,
+            990,
+            2130
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 16,
+              "kind": "proper-name-line",
+              "form": "單直線",
+              "position": "「多馬」二字左旁",
+              "certainty": "high",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p020-c005",
+          "layer": "body",
+          "text": "個月以前、他的鍋底、若是透煙、他也未必就能如意",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            735,
+            435,
+            845,
+            2130
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p020-c006",
+          "layer": "body",
+          "text": "罷、約百也必說、他的椅子若有損壞、後來修好了、那",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            598,
+            435,
+            708,
+            2130
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 2,
+              "kind": "proper-name-line",
+              "form": "單直線",
+              "position": "「約百」二字左旁",
+              "certainty": "high",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p020-c007",
+          "layer": "body",
+          "text": "裂開的縫口、還能伸進兩個指頭去、他也許不如意",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            455,
+            435,
+            565,
+            2130
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p020-c008",
+          "layer": "body",
+          "text": "罷、哈喇也必說、他的門口當中、若有個猫、每日在那",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            318,
+            435,
+            428,
+            2130
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 2,
+              "kind": "proper-name-line",
+              "form": "單直線",
+              "position": "「哈喇」二字左旁",
+              "certainty": "high",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p020-c009",
+          "layer": "body",
+          "text": "裏蹲着、恐怕他也不喜歡罷、雅各也必說、他屋裏鋪",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            172,
+            435,
+            285,
+            2130
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 13,
+              "kind": "proper-name-line",
+              "form": "單直線",
+              "position": "「雅各」二字左旁",
+              "certainty": "high",
+              "display": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688373",
+      "label": "館方影像 21",
+      "image_sha256": "fc2c8e11ae65a48bff966324532d79ff5daf141caf9441bbe48f5291cc3e7bc2",
+      "state": "reviewed",
+      "note": "全幅是一個半葉，四周有雙線邊框和界欄。版心在左緣：上方刻書名「知足常樂」，下接黑魚尾（三道斜紋），中下方刻葉碼「八」。框內正文共9欄，從右向左讀，每欄20字（不計「、」）。原印的頓點「、」在字的右下方，全部按原位置錄入text。沒有雙行小字細註，也沒有朱批、圈點或旁註。框外天頭空白沒有字。右緣露出相鄰書葉的紙邊和深色底襯，沒有字。框內可見背面字透過來的淡墨（透墨），不錄。兩軌所記的每欄字數（15字或約20字）以及bbox的y範圍和葉碼位置都和原圖不符，已依原圖重新定位。全幅沒有未讀的位置。",
+      "columns": [
+        {
+          "id": "p021-c001",
+          "layer": "body",
+          "text": "的地氈、若離墻窄着一二碼、他也未必願意罷、那知",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1263,
+            450,
+            1400,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c002",
+          "layer": "body",
+          "text": "狄先生、竟不以知足爲題目、定規用鼻子爲題目、所",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1125,
+            450,
+            1263,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c003",
+          "layer": "body",
+          "text": "以衆人都同心合意的、要聽他的講論、狄先生一進",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            988,
+            450,
+            1125,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c004",
+          "layer": "body",
+          "text": "院內的吃飯堂門、見他們各人都坐在自己的椅子",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            850,
+            450,
+            988,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c005",
+          "layer": "body",
+          "text": "上、其餘的地方、周圍的鄰舍、業已坐滿了、衆人都注",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            713,
+            450,
+            850,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c006",
+          "layer": "body",
+          "text": "目看他、因爲他的面目、有喜笑的容貌、使衆人願意",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            575,
+            450,
+            713,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c007",
+          "layer": "body",
+          "text": "聽他講論、狄先生開口說、衆位先生們呵、內中有一",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            438,
+            450,
+            575,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c008",
+          "layer": "body",
+          "text": "老人聽見他這樣的稱呼、就低聲說、他還很和氣咧、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            300,
+            450,
+            438,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c009",
+          "layer": "body",
+          "text": "狄先生又說、今日晚上、我很歡喜到你們這裏來、特",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉",
+                "㕛"
+              ],
+              "reason": "字形是「又」內加一點，與「叉」同形；依文意讀「又」，保留異寫疑點"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            156,
+            450,
+            300,
+            2150
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p021-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            450,
+            119,
+            800
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p021-c011",
+          "layer": "running-title",
+          "text": "八",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            75,
+            1440,
+            119,
+            1515
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688374",
+      "label": "館方影像 22",
+      "image_sha256": "78801d190c15e4c038db179861bdc11f143de9f52685ac4751fc95cd4ecf3586",
+      "state": "reviewed",
+      "note": "全幅為一個右半葉，四周單邊框並有界欄。框內正文九欄，每欄十五字（含原印頓點的欄碼點數較多），由右向左讀。頓點「、」為原印，已留在 text 內。第3欄與第5欄「約翰」左側各有一條原刻專名直線，列入 marks。天頭空白無字。左緣露出相鄰書葉紙邊、框線和深色底襯，沒有字。框內可見背面淡墨透過，屬透墨，不錄。右緣版心上部有幾個淡字，已被裁到書葉邊緣，下方有魚尾；版心中下部近邊緣有一個淡字，像「八」。這些字是否屬本面印字，無法確定是正面淡印還是背面透墨，已逐處調查，以 □ 及 uncertainties／gaps 保留。全幅沒有未巡查的區域。",
+      "columns": [
+        {
+          "id": "p022-c001",
+          "layer": "body",
+          "text": "爲要論一件事、給大衆聽聽、因爲這件事與人人都",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1294,
+            431,
+            1388,
+            2281
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p022-c002",
+          "layer": "body",
+          "text": "有關係、就是你們的鼻子、我現在先用我自己的鼻",
+          "uncertainties": [
+            {
+              "offset": 19,
+              "length": 1,
+              "candidates": [
+                "己",
+                "已"
+              ],
+              "reason": "字形上端開合不明，按文意讀「己」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1144,
+            431,
+            1244,
+            2281
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p022-c003",
+          "layer": "body",
+          "text": "子、作個比方、講給你們聽、內中有一人名約翰、就低",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1000,
+            431,
+            1100,
+            2281
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 21,
+              "kind": "proper-name-line",
+              "form": "直線",
+              "position": "「約翰」（offset 19–20）左旁",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p022-c004",
+          "layer": "body",
+          "text": "聲說、若論到他的鼻子、可沒有多話說罷、你看他的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            862,
+            431,
+            962,
+            2281
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p022-c005",
+          "layer": "body",
+          "text": "鼻子、是多麼一點兒、並沒有我的指甲大、這約翰本",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            719,
+            431,
+            819,
+            2281
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 22,
+              "kind": "proper-name-line",
+              "form": "直線",
+              "position": "「約翰」（offset 20–21）左旁",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p022-c006",
+          "layer": "body",
+          "text": "是個好取笑的、也常有咕嚷的事、狄先生又說、你們",
+          "uncertainties": [
+            {
+              "offset": 11,
+              "length": 1,
+              "candidates": [
+                "嚷",
+                "囔"
+              ],
+              "reason": "右邊部件疑為「襄」或「囊」，筆畫稠密，難以確定"
+            },
+            {
+              "offset": 18,
+              "length": 1,
+              "candidates": [
+                "又",
+                "叉",
+                "㕛"
+              ],
+              "reason": "字形是「又」中間多一點，按上下文讀作「又」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            581,
+            431,
+            681,
+            2281
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p022-c007",
+          "layer": "body",
+          "text": "知道我是個醫生、我東奔西走的時候、不但是開了",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            444,
+            431,
+            544,
+            2281
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p022-c008",
+          "layer": "body",
+          "text": "眼、開了耳、連鼻子也開了、你們當中若有人說、這鼻",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            300,
+            431,
+            400,
+            2281
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p022-c009",
+          "layer": "body",
+          "text": "子我們都知道他的用處、爲甚麼不把我們所不知",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            156,
+            431,
+            256,
+            2281
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p022-c010",
+          "layer": "running-title",
+          "text": "□□□□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 4,
+              "candidates": [],
+              "reason": "字跡淡而且被裁，無法讀出；也不能排除是背面透墨"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 4,
+              "cause": "faint-and-trimmed",
+              "reason": "版心文字淡且被裁切，原圖無法確讀"
+            }
+          ],
+          "bbox": [
+            1425,
+            425,
+            1500,
+            700
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p022-c011",
+          "layer": "paratext",
+          "text": "□",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "八"
+              ],
+              "reason": "字淡且近裁邊，形似「八」，但不能排除是透墨"
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": 1,
+              "cause": "faint-and-trimmed",
+              "reason": "淡字近裁邊，屬本面或透墨無法判定"
+            }
+          ],
+          "bbox": [
+            1462,
+            1875,
+            1500,
+            1975
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688375",
+      "label": "館方影像 23",
+      "image_sha256": "5dc921e5783b4003977910389c23d82ddfab619f2ddf91b7ae98d430c620f103",
+      "state": "reviewed",
+      "note": "全幅是一個半葉。上方是空白天頭。中間是雙線邊框，框內有9行正文，每行20字，由右至左直排。左邊版心上段印書名「知足常樂」，下接魚尾，下段印頁碼「九」。右緣露出鄰葉邊框和書口，沒有可讀文字。句讀是原印頓點，照錄為「、」，已入 text。第3行「約翰」右旁有原印專名直線，列入 marks。天頭約在原圖 (1210,355) 處有一點污痕，不是文字。紙背透墨很淡，不能辨識，與文字分開，未錄入。兩軌第2、4行的「呌」回圖核對，確是口旁加斗形，照原形錄。兩軌 bbox 下界都不準：first 的頁碼定位錯，blind 的正文下界和頁碼定位都錯。已按原圖重定，正文下界約 2300，頁碼約在 y 1745–1820。沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p023-c001",
+          "layer": "body",
+          "text": "道的事、告訴我們呢、你們果然知道鼻子的用處麼、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1306,
+            425,
+            1440,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p023-c002",
+          "layer": "body",
+          "text": "我想不能罷、你們從來聽見過各人的鼻子、能呌他",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1163,
+            425,
+            1300,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p023-c003",
+          "layer": "body",
+          "text": "知足感恩麼、約翰回答說、那个可沒聽見啊、因爲鼻",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1013,
+            425,
+            1150,
+            2300
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 6,
+              "kind": "專名線",
+              "form": "單直線，跨「約翰」二字（offset 6–7）",
+              "position": "字右旁",
+              "certainty": "high",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p023-c004",
+          "layer": "body",
+          "text": "子沒有舌頭、不會說話、怎麼能呌人知足感恩呢、狄",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            875,
+            425,
+            1013,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p023-c005",
+          "layer": "body",
+          "text": "先生說、朋友呵、有許多沒有舌頭的東西、能說警戒",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            731,
+            425,
+            869,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p023-c006",
+          "layer": "body",
+          "text": "我們的話、我們却沒有耳朶聽、我曾遇見過許多事",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            588,
+            425,
+            725,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p023-c007",
+          "layer": "body",
+          "text": "情、都是因着我的鼻子纔知道感恩、大約你們也必",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            444,
+            425,
+            581,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p023-c008",
+          "layer": "body",
+          "text": "遇見過這樣的事情、你們無論幾時、若有不如意的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            300,
+            425,
+            438,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p023-c009",
+          "layer": "body",
+          "text": "地方、只用想起鼻子來、就必如意了、我現在先論鼻",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            156,
+            425,
+            294,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p023-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            69,
+            430,
+            130,
+            770
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p023-c011",
+          "layer": "running-title",
+          "text": "九",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            75,
+            1745,
+            130,
+            1820
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688376",
+      "label": "館方影像 24",
+      "image_sha256": "70a6c1de2a794c9156109bf1e464dbdd6b784d17ead5e7a595fd7178f5854da5",
+      "state": "reviewed",
+      "note": "全幅是一個半葉，有雙線版框。框內有 9 行正文，每行 20 字，由右至左直排。原印頓點「、」照錄在 text 中。上方天頭和下方地腳空白。右框外中上部有魚尾紋，那裏沒有書名或頁碼文字。左緣露出鄰葉的雙線邊框和書口，沒有可讀的文字。紙面有反向透墨字跡，淺淡不能辨識，不當作本面文字錄入。第 9 行「印度」二字右旁有雙直專名線，已列入 marks。全幅沒有細註、旁註或藏印，沒有未讀位置。",
+      "columns": [
+        {
+          "id": "p024-c001",
+          "layer": "body",
+          "text": "子的用處、第一好聞味、只這一樣用處、心裏就當感",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1269,
+            440,
+            1411,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p024-c002",
+          "layer": "body",
+          "text": "恩、因爲沒有鼻子、所有的美味、也都聞不出來了、所",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1126,
+            440,
+            1269,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p024-c003",
+          "layer": "body",
+          "text": "有的香花、也都辜負了、可惜你們只知道許多美味、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            984,
+            440,
+            1126,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p024-c004",
+          "layer": "body",
+          "text": "是因着鼻子得的、沒想到還有許多惡味、也是因着",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            841,
+            440,
+            984,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p024-c005",
+          "layer": "body",
+          "text": "鼻子、纔不受害、你若是沒有鼻子、怎能知道家中有",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            700,
+            440,
+            841,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p024-c006",
+          "layer": "body",
+          "text": "惡味呢、你若是沒有鼻子、怎知臭水道塞住了呢、你",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            558,
+            440,
+            700,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p024-c007",
+          "layer": "body",
+          "text": "若沒有鼻子、你家中有了死老鼠、怎能知道呢、恐怕",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            415,
+            440,
+            558,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p024-c008",
+          "layer": "body",
+          "text": "被他薰死了、也是不知道的、可見保守你的性命、是",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            273,
+            440,
+            415,
+            2275
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p024-c009",
+          "layer": "body",
+          "text": "多虧了你的鼻子、我從前在印度的時候、若不是有",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            131,
+            440,
+            273,
+            2275
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 12,
+              "kind": "proper-name-line",
+              "form": "雙直線，貫「印度」二字",
+              "position": "right",
+              "certainty": "certain",
+              "display": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688377",
+      "label": "館方影像 25",
+      "image_sha256": "601978d1ef5d84adfc874c9040af05911812a6c46ebb561c18dec97e19642567",
+      "state": "reviewed",
+      "note": "全幅為一個半葉，四周有雙邊框。框內正文共 9 欄，豎排，由右至左讀，每欄由上框讀到下框。左側版心有書名「知足常樂」，下面是魚尾，下方有葉次「十」。右側露出鄰葉的書口紙邊和框線殘段，沒有可讀文字。天頭和地腳空白，沒有藏印、題簽、旁註或細註。欄內「、」是原印在欄內的標點，已照錄入 text。全幅都已讀完，沒有未讀位置。bbox 以原圖 1544×2500 像素計，由顯示圖 1235×2000 乘 1.25 換算。欄界按實際字列位置估定。blind 軌下界約 1775 偏短，實際字列下延至約 2288。",
+      "columns": [
+        {
+          "id": "p025-c001",
+          "layer": "body",
+          "text": "鼻子、有好幾次、必要被藥死、有一天作煤氣的、壞了",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1350,
+            419,
+            1438,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c002",
+          "layer": "body",
+          "text": "一箇氣筩、若不是我的鼻子聞見、必要被煤氣冲到",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1209,
+            419,
+            1350,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c003",
+          "layer": "body",
+          "text": "空中、掉下來跌碎身子、幸虧我的鼻子聞見煤氣、就",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1069,
+            419,
+            1209,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c004",
+          "layer": "body",
+          "text": "去告訴那作煤氣的人、說筒子壞了、呌他快快修理",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            928,
+            419,
+            1069,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c005",
+          "layer": "body",
+          "text": "熨貼、不然、不但是我自己被煤氣害死、連那一方的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            788,
+            419,
+            928,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c006",
+          "layer": "body",
+          "text": "人、也都要遭害了、因爲人若多喘那樣的氣、肺中的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            646,
+            419,
+            788,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c007",
+          "layer": "body",
+          "text": "養氣不足、血就失其功用、不能補養身體、且必有毒",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            506,
+            419,
+            646,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c008",
+          "layer": "body",
+          "text": "入肺、散於週身、所以能害人的性命、但管着保守這",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            365,
+            419,
+            506,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c009",
+          "layer": "body",
+          "text": "肺的、就是鼻子、這鼻子如同一個看守門戶的、有美",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            225,
+            419,
+            365,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p025-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            419,
+            119,
+            763
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p025-c011",
+          "layer": "running-title",
+          "text": "十",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            75,
+            1912,
+            125,
+            1969
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688378",
+      "label": "館方影像 26",
+      "image_sha256": "9cd06b4de5d8dc588146e59252418b34f91b6a6d059b83c5cff8ce72cf8335f2",
+      "state": "reviewed",
+      "note": "全幅是一個右半葉（顯示圖 1238×2000，換算原圖比例 1.25）。正文四周雙邊框，外框約 x119–1500、y397–2063。框內有正文 9 欄，豎排，從右向左讀。每欄由上框讀到下框，每欄 24 字左右。欄內原印頓點「、」已併入 text。右側版心只露出半個魚尾（約 x1438–1500、y775–813），沒有可見文字；右緣上段有淡痕，判為透墨或紙面污痕，不是文字。左側露出鄰葉書口紙邊，約 x0–75，上段有模糊的透影，看不出字。天頭（y0–397）和地腳（y2063–2500）都沒有文字、藏印、題簽或旁註。沒有雙行細註。全幅都已查過，沒有未讀位置。bbox 依原圖 1547×2500 推算，屬於約略位置。",
+      "columns": [
+        {
+          "id": "p026-c001",
+          "layer": "body",
+          "text": "味進來、呌他快樂、有惡氣進來、呌他難受、所以應當",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1278,
+            425,
+            1409,
+            2038
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p026-c002",
+          "layer": "body",
+          "text": "因爲你臉上有個鼻子、心裏感恩、再看鐵匠所用的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1135,
+            425,
+            1266,
+            2038
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p026-c003",
+          "layer": "body",
+          "text": "風匣、兩頭若沒有合頁、就不好使了、人的肺、如同風",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            991,
+            425,
+            1123,
+            2038
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p026-c004",
+          "layer": "body",
+          "text": "匣一樣、若沒有鼻子、也就不好使了、凡進到肺裏的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            848,
+            425,
+            979,
+            2038
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p026-c005",
+          "layer": "body",
+          "text": "風氣、必須從鼻子裏經過、鼻子裏長的毛、特爲擋住",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            705,
+            425,
+            836,
+            2038
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p026-c006",
+          "layer": "body",
+          "text": "風氣中的小灰塵、免得入到肺裏去、因此應當爲鼻",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            563,
+            425,
+            694,
+            2038
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p026-c007",
+          "layer": "body",
+          "text": "子有感恩的心、鼻子裏有濕氣、好洗去所擋的灰塵、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            419,
+            425,
+            550,
+            2056
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p026-c008",
+          "layer": "body",
+          "text": "鼻子裏有暖氣、把所喘的天氣、先暖一暖、以後再送",
+          "uncertainties": [
+            {
+              "offset": 22,
+              "length": 1,
+              "candidates": [
+                "送",
+                "迗"
+              ],
+              "reason": "末字上部寫作「关」形，筆畫稍擠，判為「送」的鉛字字形。保留候選以備覆核。"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            276,
+            425,
+            408,
+            2038
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p026-c009",
+          "layer": "body",
+          "text": "到肺裏去、不然、冷風必傷了肺、因此肺中受病、慢慢",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            144,
+            425,
+            269,
+            2038
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688379",
+      "label": "館方影像 27",
+      "image_sha256": "d542648c638820a2afc69e23f4c2a9d89c38221ebf44a1108b3241aae3d8e716",
+      "state": "reviewed",
+      "note": "全幅單頁影像，是四周雙邊框的半葉。版心在左側，由上到下為書名「知足常樂」、黑魚尾、葉次「十一」。框內正文共九欄，由右到左讀，每欄約十九至二十二字。字旁的「、」是原印句讀，已錄入 text。沒有細註、旁註或藏印。框上方天頭右側及正文中段有背面透墨和反印痕，看不出文字，所以不錄。右緣是鄰葉紙邊和裝訂處，左緣是書背和襯底，這兩處都沒有文字。全幅已讀完，沒有未讀位置。第九欄末字「很、」的文意接下一葉。",
+      "columns": [
+        {
+          "id": "p027-c001",
+          "layer": "body",
+          "text": "的就死了、所以你有這個鼻子、就應當有感恩的心、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1300,
+            440,
+            1437,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c002",
+          "layer": "body",
+          "text": "再看你的臉、若沒有鼻子、還算好看麼、你看我的鼻",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1156,
+            440,
+            1300,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c003",
+          "layer": "body",
+          "text": "子、就是很小、也比沒有的強、如同俗語說、有毛不算",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1012,
+            440,
+            1156,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c004",
+          "layer": "body",
+          "text": "秃子、你再摸一摸鼻子、是一半硬的、一半輭的、比方",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "秃",
+                "禿"
+              ],
+              "reason": "欄首字上部為禾、下部為几，字形較近「秃」。first 軌錄「禿」，blind 軌錄「秃」，兩字是異體，現按圖形採「秃」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            869,
+            440,
+            1012,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c005",
+          "layer": "body",
+          "text": "你的鼻子若是銅鐵打的、或是油灰揑的、就一點用",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            725,
+            440,
+            869,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c006",
+          "layer": "body",
+          "text": "處沒有了、設若一碰、就必裂開、或是一摸、不是掉了、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            575,
+            440,
+            725,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c007",
+          "layer": "body",
+          "text": "就是歪了、你若傷風、鼻子若是硬的、有甚麼法子醫",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            431,
+            440,
+            575,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c008",
+          "layer": "body",
+          "text": "治呢、因此凡有鼻子的、就應當有感恩的心、再說鼻",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            288,
+            440,
+            431,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c009",
+          "layer": "body",
+          "text": "子也能幇助嘴說話、若沒有鼻子、說話必費事得很、",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "幇",
+                "幫",
+                "帮"
+              ],
+              "reason": "第四字下部從巾，上部近似「封」，字形接近異體「幇」。first 軌錄正字「幫」"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            147,
+            440,
+            288,
+            2285
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p027-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            50,
+            444,
+            125,
+            800
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p027-c011",
+          "layer": "running-title",
+          "text": "十一",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            55,
+            2075,
+            125,
+            2140
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688380",
+      "label": "館方影像 28",
+      "image_sha256": "a1474ddacc3770245733bc94cc02fc75958fd5b2624e25ea463261094969c0fa",
+      "state": "reviewed",
+      "note": "這是單頁半葉影像，原圖為1542×2500。正文框約在x 118至1500、y 400至2320，四周雙邊。框內正文共九欄，由右到左讀，每欄十九至二十一字。欄內原印頓點「、」已錄入text。沒有雙行小註，沒有旁註，也沒有藏印。右側版心只露出魚尾局部，約在x 1437至1506、y 775至850，看不到書名或葉次文字。天頭在y 0至400，右上方有反面透墨的淡字痕，無法讀成本面文字。左緣x 0至110是前一葉的紙邊和書背，約y 1300處有零星墨痕，沒有可讀文字。第一欄「如今」接上一幅，第九欄末「腦子」接下一幅。本幅內沒有重拍或重疊。全幅都已查過，沒有未讀的位置。",
+      "columns": [
+        {
+          "id": "p028-c001",
+          "layer": "body",
+          "text": "如今你把鼻子揑着、就是用力歌唱、也不能有聲音、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1272,
+            420,
+            1415,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p028-c002",
+          "layer": "body",
+          "text": "知道這個、就必因爲有鼻子、有感恩的心、還有一件",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1128,
+            420,
+            1271,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p028-c003",
+          "layer": "body",
+          "text": "事、是你們沒有想到的、就是鼻子還能幇助人吃飯、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            984,
+            420,
+            1127,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p028-c004",
+          "layer": "body",
+          "text": "我說這話、不是鼻子能聞出飯的香味來、因爲那是",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            840,
+            420,
+            983,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p028-c005",
+          "layer": "body",
+          "text": "不用說的、是說若沒有鼻子、那口裏嚼飯的聲音、就",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            696,
+            420,
+            839,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p028-c006",
+          "layer": "body",
+          "text": "把你的腦子震壞了、在槽牙和耳朶當中、有許多小",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            553,
+            420,
+            695,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p028-c007",
+          "layer": "body",
+          "text": "核、把嚼飯的聲音、帶到耳朶裏去、若是沒有鼻子、每",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            409,
+            420,
+            552,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p028-c008",
+          "layer": "body",
+          "text": "逢嚼飯的時候、如同一些沙石倒在你頭上一樣、只",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            265,
+            420,
+            408,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p028-c009",
+          "layer": "body",
+          "text": "因有了鼻子就從鼻子裏洩出些去、所以倒在腦子",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            118,
+            420,
+            264,
+            2305
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688381",
+      "label": "館方影像 29",
+      "image_sha256": "c6c86391be67a045bd4f4a77176af84fb88856d0bd0851e3c0e3c14519be35d5",
+      "state": "reviewed",
+      "note": "全幅是一個半葉，版心在左。上方約四分之一是空白天頭。正文四周有粗細雙線版框，框內有正文9欄，由右至左直排，每欄19到20字。句讀是原印在字右下方的頓點「、」，已照錄在 text 內。左邊版心直印書名「知足常樂」，書名下有魚尾紋飾，魚尾內沒有文字；版心下方印葉碼「十二」。右緣露出鄰葉的版框線和裝訂邊，沒有可讀文字。沒有藏印、旁註、細註或影幅重疊，也沒有未讀位置。只有三處「咕囔／咕嚷」的聲旁字形未能確定，已列入 uncertainties。",
+      "columns": [
+        {
+          "id": "p029-c001",
+          "layer": "body",
+          "text": "裏的聲音、自然少了、朋友們呵、如今你們人人臉上",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1298,
+            431,
+            1406,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c002",
+          "layer": "body",
+          "text": "帶着有感恩的東西、就是你們的鼻子、這鼻子常警",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1148,
+            431,
+            1256,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c003",
+          "layer": "body",
+          "text": "戒你們、呌你們知道感恩、却不用利害的法子、我不",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1004,
+            431,
+            1112,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c004",
+          "layer": "body",
+          "text": "知道你們當中、有肯咕囔的沒有、若有人因爲自己",
+          "uncertainties": [
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "聲旁上部筆畫粗重，分不出是囊還是襄"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            860,
+            431,
+            969,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c005",
+          "layer": "body",
+          "text": "所有的不多、就不如意、或是因爲要得一件東西、就",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            716,
+            431,
+            825,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c006",
+          "layer": "body",
+          "text": "發怨言、這樣的人、就當把鼻子塞住、試一試、沒有鼻",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            572,
+            431,
+            681,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c007",
+          "layer": "body",
+          "text": "子、是甚麼樣、果然如此、你必終日說、倘能呌我再得",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            429,
+            431,
+            538,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c008",
+          "layer": "body",
+          "text": "回鼻子來、不論有甚麼苦楚、我再也不咕囔了、我從",
+          "uncertainties": [
+            {
+              "offset": 18,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "聲旁上部筆畫粗重，分不出是囊還是襄"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            285,
+            431,
+            394,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c009",
+          "layer": "body",
+          "text": "前因爲一點小事、就不住的咕囔、眞是無知的人了、",
+          "uncertainties": [
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "聲旁上部筆畫粗重，分不出是囊還是襄"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            141,
+            431,
+            250,
+            2288
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p029-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            431,
+            119,
+            781
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p029-c011",
+          "layer": "running-title",
+          "text": "十二",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            56,
+            2144,
+            119,
+            2213
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688382",
+      "label": "館方影像 30",
+      "image_sha256": "7b1b5d47b795d11f53add86ccd4d1a38fa60d2ac0bc4dc06c420867a8b6755f1",
+      "state": "reviewed",
+      "note": "這是一個半葉，右側是版心折口，只露出魚尾紋飾。版框是雙線框，上方天頭空白。框內有正文9欄，由右至左直排，每欄滿行。欄中的頓點「、」是原印在欄內的標點，已照原樣錄入 text。第3欄「感謝」與「上帝」之間有一字擡頭空格，以全形空格記錄這個空位，不是加字。版心魚尾上下及框外右側有很淡的字影，是透墨或鄰葉印痕，無法辨讀，也不是本面印出的文字，所以沒有錄入。左緣露出相鄰葉的框線，沒有可讀文字。沒有細註、藏印或旁註，也沒有重疊或未讀的位置。",
+      "columns": [
+        {
+          "id": "p030-c001",
+          "layer": "body",
+          "text": "所以你應當爲所得的一切恩典、就是你的耳朶眼",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1290,
+            412,
+            1405,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p030-c002",
+          "layer": "body",
+          "text": "睛、和你全身一點災病沒有、以及你所享受的許多",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1150,
+            412,
+            1265,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p030-c003",
+          "layer": "body",
+          "text": "福氣、感謝　上帝、從此以後、你幾時有不如意的地",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1008,
+            412,
+            1123,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p030-c004",
+          "layer": "body",
+          "text": "方、要咕咕囔囔的時候、就當對着鏡子看看你的鼻",
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 2,
+              "candidates": [
+                "囔囔",
+                "嚷嚷"
+              ],
+              "reason": "右側部件上部筆畫密集，看起來接近「囊」，但與「襄」不能確實區分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            867,
+            412,
+            982,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p030-c005",
+          "layer": "body",
+          "text": "子、還在臉上沒有、或是用指頭彈着鼻子說、這一件",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            725,
+            412,
+            840,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p030-c006",
+          "layer": "body",
+          "text": "既然好好的、還有別的、也好好的、就不當爲別的事",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "既",
+                "旣"
+              ],
+              "reason": "右旁是旡還是无形，在影像中不能確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            584,
+            412,
+            699,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p030-c007",
+          "layer": "body",
+          "text": "情、咕囔了、說完之後、衆人各自散開、這不過把狄先",
+          "uncertainties": [
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "與第4欄同一字形，右側部件是囊還是襄不能確實區分"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            443,
+            412,
+            558,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p030-c008",
+          "layer": "body",
+          "text": "生所講的大畧記記、總不如他說的仔細、從此可知",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            302,
+            412,
+            417,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p030-c009",
+          "layer": "body",
+          "text": "凡人所享受的、當隨時現出感恩的心來、不當爲一",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            158,
+            412,
+            273,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688383",
+      "label": "館方影像 31",
+      "image_sha256": "fdae37b64e604a9e99c228aaf5ec0f994bd8cee0de11ec27d6ef0dd7662bcb0c",
+      "state": "reviewed",
+      "note": "全幅是單面的印本半葉。上方天頭是空白，只有零星污點，沒有文字。框內正文從右到左共9行，每行20字，沒有雙行小註。行內原印的頓點「、」已錄入 text。框左側的版心上方印有書名「知足常樂」，下接魚尾形斜紋，下方印有葉碼「十三」。右緣露出相鄰葉的紙邊，看不到可讀文字。全幅沒有藏印、題簽、旁註或重拍。全幅都已遍看，沒有漏讀的位置。目前留下的疑點有兩類：第1行和第8行的「囔／嚷」字形，以及第1行第二個「想」字下方是否有頓點。",
+      "columns": [
+        {
+          "id": "p031-c001",
+          "layer": "body",
+          "text": "半點不順心的小事、就咕咕囔囔、也當想一想、在這",
+          "uncertainties": [
+            {
+              "offset": 12,
+              "length": 2,
+              "candidates": [
+                "囔囔",
+                "嚷嚷"
+              ],
+              "reason": "原圖口旁右側上部筆畫繁密，較接近「囊」，但在這個解析度下不能完全排除「襄」，所以「囔」和「嚷」都列為候選"
+            },
+            {
+              "offset": 20,
+              "length": 1,
+              "candidates": [
+                "、",
+                ""
+              ],
+              "reason": "第二個「想」字右下方似乎有一點墨，形狀像頓點，但可能只是「心」部末點的延伸。兩軌都沒有錄這個點"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1290,
+            419,
+            1420,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c002",
+          "layer": "body",
+          "text": "一樣不順心處、內中還有許多恩典、應該感謝、那樣",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1155,
+            419,
+            1285,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c003",
+          "layer": "body",
+          "text": "樣順心的更該感謝了、自從狄先生發出這番議論、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1025,
+            419,
+            1160,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c004",
+          "layer": "body",
+          "text": "耶利米院中的人盡都改變行爲、他去了以後、有半",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            885,
+            419,
+            1020,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c005",
+          "layer": "body",
+          "text": "個月的工夫、人人都不住的摸自己的鼻子、在樣樣",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            745,
+            419,
+            880,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c006",
+          "layer": "body",
+          "text": "事上、也忘不了自己的鼻子、說話的時候、也想起自",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            605,
+            419,
+            740,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c007",
+          "layer": "body",
+          "text": "己的鼻子、無論誰照鏡子的時候、都留心看自己的",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            465,
+            419,
+            600,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c008",
+          "layer": "body",
+          "text": "鼻子、誰若咕囔、別人就對他說、你必是忘了自己的",
+          "uncertainties": [
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "這個字和第1行「咕咕囔囔」是同一字形，右側上部筆畫繁密，較像「囊」，但不能完全確定"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            330,
+            419,
+            465,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c009",
+          "layer": "body",
+          "text": "鼻子罷、或是說、快看看你自己的鼻子罷、又有人說、",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            190,
+            419,
+            325,
+            2105
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p031-c010",
+          "layer": "running-title",
+          "text": "知足常樂",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            44,
+            425,
+            122,
+            762
+          ],
+          "in_reading": false,
+          "marks": []
+        },
+        {
+          "id": "p031-c011",
+          "layer": "paratext",
+          "text": "十三",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            50,
+            1980,
+            128,
+            2082
+          ],
+          "in_reading": false,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688384",
+      "label": "館方影像 32",
+      "image_sha256": "1d699fcc620a79f7f01bd1b21a5bf91b0bed2158a2aa26e6eabcbd2f13e16fd6",
+      "state": "reviewed",
+      "note": "全幅是單面印本半葉。上方天頭空白。框線上邊和左邊是雙線，右側是單細線，下邊是雙線。框內正文由右至左共9直行。第1至8行各滿20字，第9行只有7字，之後是空白。句讀是印在字右下的頓點「、」，已照原樣錄入text，沒有另列marks。右緣框外中段約在原圖x≈1430–1500、y≈770–830有魚尾形黑紋，未見書名或葉碼。左緣露出相鄰葉紙邊和裝訂縫，沒有文字。地腳空白。沒有藏印、旁註或細註。全幅都已讀過，沒有未讀位置。待解的地方只有「咕囔／咕嚷」的聲旁，原圖這一處筆畫密集，目前解析度下不能確定。",
+      "columns": [
+        {
+          "id": "p032-c001",
+          "layer": "body",
+          "text": "你用點棉花塞住你自己的鼻子罷、闔院的人、各人",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            1306,
+            437,
+            1410,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p032-c002",
+          "layer": "body",
+          "text": "都因這鼻子、觸目警心、不敢像從前那樣咕囔了、也",
+          "uncertainties": [
+            {
+              "offset": 19,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "口旁右半上部筆畫密集，在這個解析度下分不出襄和囊；兩軌各取一形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1169,
+            437,
+            1270,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p032-c003",
+          "layer": "body",
+          "text": "有自己謹守、把咕囔的毛病、全都改了的、所以耶利",
+          "uncertainties": [
+            {
+              "offset": 8,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "同第2行，聲旁筆畫在圖上無法分辨"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            1028,
+            437,
+            1135,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p032-c004",
+          "layer": "body",
+          "text": "米院裏、那些心懷不平口發怨言的人、從此就減少",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            890,
+            437,
+            1000,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p032-c005",
+          "layer": "body",
+          "text": "了許多、內中還有些門徒、常聽他的牧師說、凡作基",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            750,
+            437,
+            860,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p032-c006",
+          "layer": "body",
+          "text": "督徒的、不當有抱怨的事、因爲基督在世的時候、雖",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            619,
+            437,
+            725,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p032-c007",
+          "layer": "body",
+          "text": "然受過很重的苦難、總沒說過一句抱怨的話、於是",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            481,
+            437,
+            590,
+            2310
+          ],
+          "in_reading": true,
+          "marks": [
+            {
+              "after": 22,
+              "kind": "punctuation",
+              "form": "疑似頓點",
+              "position": "「是」字右下，貼近下框線",
+              "certainty": "low",
+              "display": ""
+            }
+          ]
+        },
+        {
+          "id": "p032-c008",
+          "layer": "body",
+          "text": "他們就痛除前非、各自謹言、從此耶利米院內的咕",
+          "uncertainties": [],
+          "gaps": [],
+          "bbox": [
+            325,
+            437,
+            430,
+            2300
+          ],
+          "in_reading": true,
+          "marks": []
+        },
+        {
+          "id": "p032-c009",
+          "layer": "body",
+          "text": "囔、可算都除掉了、",
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 1,
+              "candidates": [
+                "囔",
+                "嚷"
+              ],
+              "reason": "同第2行，聲旁筆畫在圖上無法分辨；兩軌各取一形"
+            }
+          ],
+          "gaps": [],
+          "bbox": [
+            188,
+            437,
+            295,
+            1045
+          ],
+          "in_reading": true,
+          "marks": []
+        }
+      ]
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688385",
+      "label": "館方影像 33",
+      "image_sha256": "67827498cfe80f8dfb138cc35049b11870388f55c0c7a94720df15762efa16fc",
+      "state": "reviewed-blank",
+      "note": "全幅是一張素色黃褐紙面，應為封面或書衣的內側空白面。圖面原尺寸為1544×2500；以下座標都已按1.25倍換回原圖像素。紙面大約在 x 38–1470、y 56–2450；右側約 x 1475–1540 是摺縫，以及書背或裝訂處露出的紙層；四周深灰色是拍攝襯底。紙上沒有界欄、版框、版心或魚尾，欄數為0，也沒有細註。紙面只看到纖維紋、零星小污點，以及約 (890,1020)、(1200,1280) 一帶的淡斑。左下緣約 x 55–105、y 2050–2450 有破損和捲邊。右側摺邊約在 y 270、940、1475 附近有幾處小裂口。全幅沒有墨書、印文、藏印、題簽、旁註、圈點或透墨字，也沒有其他可見文字，確定為無文字。兩軌原始欄都是空的（units=[]），所以沒有要分配或排除的原始欄。所有區域都已查完，沒有未讀位置。",
+      "columns": []
+    },
+    {
+      "id": "https://nrs.lib.harvard.edu/URN-3:FHCL:30888473:MANIFEST:2/canvas/canvas-drs:428688386",
+      "label": "館方影像 34",
+      "image_sha256": "dca8a40f0ab69721ce4a54be67f594d9d7ca5b811657b74b04d7b72c2de8dd5d",
+      "state": "reviewed-blank",
+      "note": "全幅是線裝冊子的素面黃褐書衣外側，可能是封底。沒有界欄、版心、題簽或書名，欄數為0，也沒有細註。紙面約在 x 44–1619、y 38–2456；四周深色部分是拍攝背景。左側約 x 125–165 有縱向白色訂線，並有四處橫向穿線結，約在 y 260、925、1515、2235 一帶。上方近中處約 x 694–731、y 150–200 有一小片淺色紙屑或補紙，上面沒有字。first 軌記這處在 y 535–600，blind 軌記在 y 105–140，兩者都和圖面不合，已按原圖更正。右中約 x 1470–1495、y 1060–1090 有一處淡褐污斑。右下緣約 x 1544–1612、y 1910–2450 磨損，層紙翹起。右緣外側約 x 1615–1625、y 400–425 及 y 760–825 有幾道深色細痕，應是內頁邊緣或襯底，不是可讀文字。全幅沒有墨書、印文、藏印、旁註或透墨字跡，也沒有還未讀過的區域。兩軌都沒有原始欄，所以 excluded 為空。",
+      "columns": []
+    }
+  ]
+}

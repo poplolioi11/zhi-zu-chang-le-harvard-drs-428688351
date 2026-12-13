@@ -1,0 +1,26 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《知足常樂》（1890 年刊本，DRS 428688351）轉錄 / Zhi zu chang le (1890 edition, DRS 428688351): Transcription",
+  "version": "0.2.0",
+  "message": "Cite this transcription version and its source canvas or column identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "references": [
+    {
+      "type": "catalogue",
+      "title": "Zhi zu chang le 1 juan: catalogue record",
+      "authors": [
+        {
+          "name": "Harvard-Yenching Library"
+        }
+      ],
+      "url": "https://id.lib.harvard.edu/alma/990094317840203941/catalog"
+    }
+  ]
+}
