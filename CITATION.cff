@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "《知足常樂》（1890 年刊本，DRS 428688351）轉錄 / Zhi zu chang le (1890 edition, DRS 428688351): Transcription",
+  "title": "《知足常樂》(1890 年刊本,DRS 428688351)轉錄 / Zhi zu chang le (1890 edition, DRS 428688351): Transcription",
   "version": "0.2.0",
   "message": "Cite this transcription version and its source canvas or column identifier.",
   "authors": [
@@ -21,6 +21,28 @@
         }
       ],
       "url": "https://id.lib.harvard.edu/alma/990094317840203941/catalog"
+    }
+  ],
+  "keywords": [
+    "書籍史",
+    "基督教史",
+    "清末",
+    "基督教小冊",
+    "中文印刷",
+    "知足常樂",
+    "History of the Book",
+    "History of Christianity",
+    "Late Qing",
+    "Christian Tracts",
+    "Chinese Printing",
+    "Zhi zu chang le"
+  ],
+  "doi": "10.5281/zenodo.25220235",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25220233",
+      "description": "Zenodo series DOI for all versions"
     }
   ]
 }
